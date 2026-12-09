@@ -26,6 +26,26 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'aura-one',
+    title: 'AURA ONE',
+    category: 'Interactive VR product showcase',
+    type: 'professional',
+    description: 'An interactive launch site I built for AURA ONE, a concept VR headset. Visitors can explore the hardware in 3D, scroll through an exploded view, and compare three finishes in a 360° configurator.',
+    contribution: {
+      title: 'Frontend Developer',
+      description: 'I built the headset geometry, materials, and studio lighting in Three.js. I connected the 3D scenes to the page with GSAP ScrollTrigger and Lenis, and built the finish selector and reservation drawer in JavaScript.',
+    },
+    note: 'The reservation flow is a browser-only demo.',
+    images: projectImages['aura-one'],
+    website: 'https://aurora-one-rust.vercel.app/',
+    highlights: [
+      'A real-time headset model generated from geometry and materials in code.',
+      'A scroll-driven exploded view with labels that track the headset parts.',
+      'A drag-to-rotate configurator with Obsidian Black, Raw Titanium, and Ceramic Mist finishes.',
+    ],
+    technologies: ['Three.js', 'GSAP', 'Lenis', 'JavaScript', 'Vite', 'Vercel'],
+  },
+  {
     id: 'react-component-showcase',
     title: 'React Component Showcase',
     category: 'Interactive UI component collection',

@@ -1,4 +1,24 @@
 {
+  "aura-one": [
+    {
+      "src": "/images/projects/aura-one/launch.jpg",
+      "alt": "AURA ONE launch page with a front view of the 3D headset against a black background.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/images/projects/aura-one/engineering.jpg",
+      "alt": "Exploded view of the AURA ONE headset with its visor separated and a label for the dual Micro-OLED displays.",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/images/projects/aura-one/studio.jpg",
+      "alt": "AURA ONE Studio configurator showing the headset in Ceramic Mist and all three finish options.",
+      "width": 1600,
+      "height": 900
+    }
+  ],
   "react-component-showcase": [
     {
       "src": "/images/projects/react-component-showcase/board.png",
