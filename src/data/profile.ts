@@ -8,8 +8,9 @@ export const profile = {
   badge: '/images/profile/badge.png',
   mockStats: { connections: 512, followers: 2847 },
   about: [
-    "I'm Ronan, an IT graduate based in the Philippines. At Seaversity, I look after Linux servers and Moodle environments, and write scripts to make repetitive work a little easier.",
-    "Outside that work, I build web and mobile applications, often around everyday needs in local communities and small businesses. I'm also learning more about cloud infrastructure and DevOps. This site is a place to share what I'm building and learning along the way.",
+    "I'm Ronan, a System Administrator and Software Engineer at Seaversity. I have a BS in Information Technology and work with production Linux systems and private cloud infrastructure.",
+    'I provision virtual machines, troubleshoot live services, and automate deployments and backups. I also build full-stack applications and integrations for internal teams and clients.',
+    "I'm interested in cloud infrastructure, DevOps, and software engineering. I enjoy making systems easier to operate and building applications that simplify everyday work.",
   ],
   links: {
     github: 'https://github.com/0phl',
