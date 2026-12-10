@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Ronan Dela Cruz',
   title: 'System Administrator & Full Stack Developer',
-  bio: 'I work with Linux servers and build web applications. This is where I share my projects, things I\'m learning, and the occasional fix that took longer than it should have.',
+  bio: 'I manage production services in private cloud environments, automate deployments and backups, and build full-stack applications for internal teams and clients.',
   location: 'Philippines',
   avatar: '/images/profile/ronan-512.jpg',
   cover: '/images/profile/cover-2048.jpg',

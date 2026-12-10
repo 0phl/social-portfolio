@@ -170,7 +170,7 @@ export function MessagePanel({ onClose, onNavigate }: { onClose: () => void; onN
             </div>
             <div className="mt-6 w-full border-t border-gray-100 pt-6">
               <h4 className="text-xs font-medium text-gray-900">About</h4>
-              <p className="mt-3 text-xs leading-relaxed text-gray-500">I work with Linux servers and build web applications.</p>
+              <p className="mt-3 text-xs leading-relaxed text-gray-500">{profile.bio}</p>
             </div>
           </aside>
         </div>
